@@ -66,3 +66,59 @@ function validAnagram(first, second) {
     return true;
 }
 ```
+
+# Multiple pointers 
+
+Creating pointers or values that correspond to an index or position and move towards the beginning, end or middle based on a certain condition.
+
+**Very** efficient for solving problems with minimal space complexity as well.
+
+we have some sort of structure, linear structure, like an array or a string or later on we talk about doubly linked list. for example we are going to searching a pair of values or searching for something to meet a condition, usually we looking for a pair. and we use two references and we work towards to each other.
+
+just to recap, we have a pointer, which is just a variable and we have the second one.
+
+```js
+[-4, -3, -2, -1, 0, 1, 2, 5]
+"assadsadaskdbsakjdsagd"
+```
+
+**Example**
+
+write a function called `sumZero` which accepts a sorted array of integers. The function should find the first pair where the sum is 0. Return an array that includes both values that sum to zero or undefined if a pair does not exist.
+
+```js
+sumZero([-3,-2,-1,0,1,2,3]) // [-3, 3]
+sumZero([1,2,3]) // undefined
+```
+
+first thing that is important is that our array is sorted, if it was unsorted we were out of luck, we should find other solution.
+
+we could solve this using two for loops inside each other to compare each item to the next item and this naive approch which is not good:
+
+```js
+function sumZero(arr) {
+  for (let i = 0; i < arr.length; i++) {
+    for (let j = i+1; j < arr.length; j++) {
+      if (arr[i] + arr[j] === 0) {
+        return [arr[i], arr[j]];
+      }
+    }
+  }
+}
+
+sumZero([-4,-3,-2,-1,0,1,2,5]);
+```
+
+**Above Solution works but it's not a good solution**
+
+We can refactor this using `multiple pointers pattern` because our array is sorted we could use this pattern.
+
+as you can see our array is sorted, and in our array we know that **4** is smallest number and **5** in largest number.
+
+```js
+-4 + 5 = 1
+```
+
+this is to big, we're looking for `0`.
+
+Soooooo, what we're doing is **move** this **pointer** down. to `2`

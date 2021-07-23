@@ -163,3 +163,5 @@ function sumZero(arr) {
   }
 }
 ```
+
+that is the two pointers in this case far left and right side. towards the middle. next we're going to solve a problem which we have to start from the same side.

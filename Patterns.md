@@ -153,7 +153,8 @@ function sumZero(arr) {
   let right = arr.length - 1;
 
   while(left < right) {
-    if (arr[left] + arr[right] === 0) {
+    let sum = arr[left] + arr[right];
+    if (sum === 0) {
        return [arr[left], arr[right]]
     } else if (sum > 0) {
       right--;

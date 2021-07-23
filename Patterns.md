@@ -122,3 +122,44 @@ as you can see our array is sorted, and in our array we know that **4** is small
 this is to big, we're looking for `0`.
 
 Soooooo, what we're doing is **move** this **pointer** down. to `2`
+
+```js
+-4 + 2 = -2
+```
+
+this time it is small it is `-2`
+
+Sooooo, that means we have to have to add one to left **pointer** => -3
+
+```js
+-3 + 2 = -1
+```
+
+it is still negative,
+
+Soooo we have to add another one to the left side => -2
+
+```js
+-2 + 2 = 0
+```
+
+Yessss. that is the first pair.
+
+Refactored Solution:
+
+```js
+function sumZero(arr) {
+  let left = 0;
+  let right = arr.length - 1;
+
+  while(left < right) {
+    if (arr[left] + arr[right] === 0) {
+       return [arr[left], arr[right]]
+    } else if (sum > 0) {
+      right--;
+    } else {
+      left++;
+    }
+  }
+}
+```

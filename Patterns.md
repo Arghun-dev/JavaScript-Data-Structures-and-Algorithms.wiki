@@ -36,3 +36,12 @@ function same(arr1, arr2) {
   return true;
 }
 ```
+
+Anagrams
+
+Given two strings, write a function to determine if the second is an anagram of the first. An anagram is a word, phrase, or name formed by rearranging the letters of another, such as cinema, formed from iceman.
+
+```js
+validAnagram("car", "rat"); // false
+validAnagram("anagram", "nagaram") // true
+```

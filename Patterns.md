@@ -1,5 +1,7 @@
 # Frequency Counters
 
+**The idea behind it, is that we're using object usually in javascript to basically collect a bunch of values in their frequencies, and this is useful when you have alogorithms and challenges when you have multiple pieces of data, multiple inputs and you need to compare them, to see if their consist of similar values, if they are anagrams, if their value contained in another value, anytime you comparing peices of data, 2 inputs or more than 2, you can use this pattern**
+
 this pattern uses objects or sets to collect values/frequencies of values.
 
 this can often avoid the need for nested loops or O(N^2) operations with arrays and strings.

@@ -14,3 +14,19 @@ The essential parts of a recursive function => `Base Case` and `Different input`
 ### Base Case 
 
 The condition when the recursion ends => this is the most important concept to understand.
+
+CountDown.js
+
+```js
+function CountDown(num) {
+  // this is our base case
+  if (num <= 0) {
+    console.log('all done!!!');
+    return;
+  }
+
+  console.log(num);
+  num--;
+  CountDown(num);
+}
+```

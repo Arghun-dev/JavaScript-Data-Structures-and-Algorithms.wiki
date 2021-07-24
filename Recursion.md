@@ -8,3 +8,9 @@ It's everywhere: `JSON.parse`, `JSON.stringify`
 
 1. Any time a function is invoked it is placed (pushed) on top of the call stack.
 2. When Javascript sees the **return** keyword, or when the function ends, the compiler will remove (pop)
+
+The essential parts of a recursive function => `Base Case` and `Different input`
+
+### Base Case 
+
+The condition when the recursion ends => this is the most important concept to understand.

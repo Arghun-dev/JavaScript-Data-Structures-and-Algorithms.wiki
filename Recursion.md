@@ -30,3 +30,9 @@ function CountDown(num) {
   CountDown(num);
 }
 ```
+
+### Where things go wrong?
+
+Common problems that arrives when you writing recursive solutions 
+
+1. when base case is wrong or you don't have a base case => **So you should have a base case, without it you put your function inside an infinite loop**

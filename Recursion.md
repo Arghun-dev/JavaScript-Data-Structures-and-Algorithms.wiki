@@ -35,4 +35,8 @@ function CountDown(num) {
 
 Common problems that arrives when you writing recursive solutions 
 
-1. when base case is wrong or you don't have a base case => **So you should have a base case, without it you put your function inside an infinite loop**
+1. when base case is wrong or you don't have a base case => **So you should have a base case, without it you put your function inside an infinite loop** And you will get this error => **maximum call stack size exceeded**
+
+2. Forgetting to return or return the wrong thing. => in this case as well you'll put your recursive function inside infinite loop.
+
+**Maximum Call Stack Size Exceeded === Stack Overflow :)))**

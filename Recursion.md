@@ -40,3 +40,27 @@ Common problems that arrives when you writing recursive solutions
 2. Forgetting to return or return the wrong thing. => in this case as well you'll put your recursive function inside infinite loop.
 
 **Maximum Call Stack Size Exceeded === Stack Overflow :)))**
+
+
+### Introduction of a Design Pattern that commonly used with Recursion => Helper method Recursion
+
+So far, all the recursive function we've written are single stand alone functions, like `factorial` it is recursive itself, we call factorial from outside of the function, and factorial itself calls factorial.
+
+with `helper method` recursion, it's a little bit `different`
+
+with helper method recursion we have two functions. we have `outer function` and inside we have `recursive function`
+
+```js
+function outer(input) {
+  var outerScopedVariable = []
+
+  function helper(helperInput) {
+    // modify the outerScopedVariable
+    helper(helperInput--)
+  }
+
+  helper(input)
+
+  return outerScopedVariable;
+}
+```

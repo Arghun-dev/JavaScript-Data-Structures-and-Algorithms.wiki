@@ -3,3 +3,8 @@
 A process (a function in our case) which calls itself.
 
 It's everywhere: `JSON.parse`, `JSON.stringify`
+
+### The Call Stack
+
+1. Any time a function is invoked it is placed (pushed) on top of the call stack.
+2. When Javascript sees the **return** keyword, or when the function ends, the compiler will remove (pop)

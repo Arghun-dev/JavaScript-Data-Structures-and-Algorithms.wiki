@@ -14,3 +14,9 @@ There are many different search methods arrays in JavaScript:
 2. includes
 3. find
 4. findIndex
+
+# Big O of Linear Search
+
+Best => `O(1)`
+Worst => `O(n)`
+Average => `O(n)`

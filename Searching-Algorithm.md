@@ -66,3 +66,19 @@ binarySearch([2, 5, 6, 9, 13, 15, 28], 15)
 Worst and average case => **O(log n)**
 
 Best case => **O(1)**
+Worst and Average case => **O(log n)**
+
+# Naive String Search
+
+search for substrings in a larger string.
+
+Suppose you want to count the number of times a smaller string appears in a longer string.
+
+for example I wanna search for `haha` in the string `harold said haha in hamburg`
+
+* 1. Loop over the longer string
+* 2. Loop over the shorter string
+* 3. If the characters don't match, break out the inner loop
+* 4. If the characters do match, keep going
+* 5. If you complete the inner loop and find a match, increment the count of matches
+* 6. Return the count

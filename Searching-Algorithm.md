@@ -1,4 +1,4 @@
-# Intro to Linear Search
+# Linear Search
 
 How do we search? 
 
@@ -15,8 +15,30 @@ There are many different search methods arrays in JavaScript:
 3. find
 4. findIndex
 
-# Big O of Linear Search
+## Big O of Linear Search
 
 Best => `O(1)`
 Worst => `O(n)`
 Average => `O(n)`
+
+
+# Binary Search
+
+Binary Search is a much faster from a search
+
+**Rather than eliminating one element at a time, you can eliminate half of the remaining elements at a time**
+
+**Binary Search only works on `sorted` arrays => so the data has to be sorted to seach using Binary search**
+
+The idea is **Divide and Conquer**
+
+Binary Search Pseuducode
+
+* This function accepts a sorted array and a value
+* Create a left pointer at the start of the array, and a right pointer at the end of the array
+* While the left pointer comes before the right pointer: 
+1. Create a pointer in the middle
+2. if you find the value you want, return the index
+4. if the value is too small, move the left pointer up
+5. if the value is too large, move the right pointer down
+6. If you never find the value return -1.

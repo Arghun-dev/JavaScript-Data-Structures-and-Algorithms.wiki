@@ -82,3 +82,15 @@ for example I wanna search for `haha` in the string `harold said haha in hamburg
 * 4. If the characters do match, keep going
 * 5. If you complete the inner loop and find a match, increment the count of matches
 * 6. Return the count
+
+```js
+function naiveSearch(long, short) {
+  for(let i = 0; i < long.length; i++) {
+    for(let j = 0; j < short.length; j++) {
+      short[j] !== long[i+j]
+    }
+  }
+}
+
+naiveSearch("lorie loled", "lol")
+```

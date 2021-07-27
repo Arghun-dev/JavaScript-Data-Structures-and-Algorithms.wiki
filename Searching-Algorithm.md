@@ -60,3 +60,9 @@ function binarySearch(arr, value) {
 
 binarySearch([2, 5, 6, 9, 13, 15, 28], 15)
 ```
+
+## Big O of Binary Search
+
+Worst and average case => **O(log n)**
+
+Best case => **O(1)**

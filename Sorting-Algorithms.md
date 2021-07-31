@@ -77,11 +77,10 @@ function swap(arr, idx1, idx2) {
 
 . If `arr[j]` is greater than `arr[j + 1]`, swap those two values!
 
-naive solution
 ```js
 function bubbleSort(arr) {
-  for (let i = 0; i < arr.length; i++) {
-    for (let j = 0; j < arr.length; j++) {
+  for (let i = arr.length; i > 0; i--) {
+    for (let j = 0; j < i - 1; j++) {
       if (arr[j] > arr[j + 1]) {
         // swap
         var temp = arr[j];

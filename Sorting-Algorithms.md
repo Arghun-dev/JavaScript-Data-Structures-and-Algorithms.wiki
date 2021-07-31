@@ -45,3 +45,24 @@ function numberCompare(num1, num2) {
 
 [6, 4, 15, 10].sort(numberCompare); // [4, 6, 10, 15]
 ```
+
+
+## Bubble Sort
+
+bubble sort is not all that efficient, it's not that commonly used, it's only have one use case.
+
+**A sorting algorithm where the largest values bubble up to the top!**
+
+how it works: we have this array => `[29, 10, 14, 30, 37, 14, 18]`
+
+**as we loop through each item, we compare it to the next item, and if this one is larger than the next value, and if it is => we swap the values => so swaping is the important thing to the bubble sort**
+
+Before we sort, we must swap!
+
+Many sorting algorithms involve some type of swapping functionality (e.g. swapping to numbers to put them in order)
+
+```js
+function swap(arr, idx1, idx2) {
+  return [arr[idx1], arr[idx2]] = [arr[idx2], arr[idx1]]
+}
+```

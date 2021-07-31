@@ -131,3 +131,7 @@ function bubbleSort(arr) {
     return arr;
 }
 ```
+
+### Big O of BubbleSort
+
+in general it is `O(n^2)`, however if the data is nearly sorted or already sorted, then with optimized version `noSwaps` it's more like linear time. `O(n)` => that is the best case. So if we know that our data is nearly sorted, so we can use `BubbleSort`

@@ -66,3 +66,33 @@ function swap(arr, idx1, idx2) {
   return [arr[idx1], arr[idx2]] = [arr[idx2], arr[idx1]]
 }
 ```
+
+**BubbleSort Pseudocode**
+
+. Start looping from with a variable called `i` the end of the array towards the  beginning
+
+. Start an inner loop with a variable called `j` from the beginning until `i - 1`
+
+. Return the sorted array
+
+. If `arr[j]` is greater than `arr[j + 1]`, swap those two values!
+
+naive solution
+```js
+function bubbleSort(arr) {
+  for (let i = 0; i < arr.length; i++) {
+    for (let j = 0; j < arr.length; j++) {
+      if (arr[j] > arr[j + 1]) {
+        // swap
+        var temp = arr[j];
+        arr[j] = arr[j+1];
+        arr[j+1] = temp;
+      }
+    }
+  }
+
+  return arr;
+}
+
+bubbleSort([37, 45, 29, 8])
+```

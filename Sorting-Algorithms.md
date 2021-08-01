@@ -151,4 +151,6 @@ for example we have this array: `[5, 3, 4, 1, 2]` => what we're gonna do is that
 
 . Compare this item to the next item in the array until you find the smaller value.
 
+. Repeat this with the next element until the array is sorted
+
 **What do we actually saving, we're not actually saving the value itself,  what we're gonna save is the index of the value that we found, so that we can swap**

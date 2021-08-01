@@ -135,3 +135,20 @@ function bubbleSort(arr) {
 ### Big O of BubbleSort
 
 in general it is `O(n^2)`, however if the data is nearly sorted or already sorted, then with optimized version `noSwaps` it's more like linear time. `O(n)` => that is the best case. So if we know that our data is nearly sorted, so we can use `BubbleSort`
+
+
+## Selection Sort
+
+Similar to bubble sort, but instead of first placing large values into sorted position, it places small values into sorted position.
+
+for example we have this array: `[5, 3, 4, 1, 2]` => what we're gonna do is that we're start from at the beginning and find the minimum value and put it at first of the array. **in bubble sort we're finding largest value, but in selection sort we're finding the smallest value.**
+
+**We are going through and selecting the smallest element (the minimum) and then put it at the beginning** in this as well we use `swapping` method.
+
+### Selection Sort Pseudocode
+
+. Store the first element as the smallest value you've seen so far.
+
+. Compare this item to the next item in the array until you find the smaller value.
+
+**What do we actually saving, we're not actually saving the value itself,  what we're gonna save is the index of the value that we found, so that we can swap**

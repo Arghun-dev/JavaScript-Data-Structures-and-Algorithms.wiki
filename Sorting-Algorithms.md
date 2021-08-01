@@ -154,3 +154,15 @@ for example we have this array: `[5, 3, 4, 1, 2]` => what we're gonna do is that
 . Repeat this with the next element until the array is sorted
 
 **What do we actually saving, we're not actually saving the value itself,  what we're gonna save is the index of the value that we found, so that we can swap**
+
+### Selection Sort Big O
+
+**O(n^2)**
+
+selection sort is potentially better than bubble sort
+
+bubble sort, we're basically swapping over and over to get the largest item to the end, but in selection sort we compare values but we only make one swap at the end of each loop.
+
+**so, selection sort is better than bubble sort**
+
+**swapping is not good for memory, we're worried actually doing the swap, which is not very common to be honest, but if you were then selection sort is better, otherwise it's not very good. but it is easy and it helps us to prepare for some of the other algorithms**

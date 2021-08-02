@@ -204,8 +204,8 @@ and if your data, there's something called online algorithm => it receives new d
 
 ## Big O of Sorting Algorithms
 
-`Bubble Sort` => **Time Complexity (Best) O(n)** **Time Complexity (Average) O(n^2)** **Time Complexity (Worst) O(n^2)** **Space Complexity (Best) O(1)**  
+`Bubble Sort` => **Time Complexity (Best) O(n)** / **Time Complexity (Average) O(n^2)** / **Time Complexity (Worst) O(n^2)** / **Space Complexity (Best) O(1)**  
 
-`Insertion Sort` => **Time Complexity (Best) O(n)** **Time Complexity (Average) O(n^2)** **Time Complexity (Worst) O(n^2)** **Space Complexity (Best) O(1)**
+`Insertion Sort` => **Time Complexity (Best) O(n)** / **Time Complexity (Average) O(n^2)** / **Time Complexity (Worst) O(n^2)** / **Space Complexity (Best) O(1)**
 
-`Selection Sort` => **Time Complexity (Best) O(n^2)** **Time Complexity (Average) O(n^2)** **Time Complexity (Worst) O(n^2)** **Space Complexity (Best) O(1)**
+`Selection Sort` => **Time Complexity (Best) O(n^2)** / **Time Complexity (Average) O(n^2)** / **Time Complexity (Worst) O(n^2)** **Space Complexity (Best) O(1)**

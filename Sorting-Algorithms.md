@@ -209,3 +209,11 @@ and if your data, there's something called online algorithm => it receives new d
 `Insertion Sort` => **Time Complexity (Best) O(n)** / **Time Complexity (Average) O(n^2)** / **Time Complexity (Worst) O(n^2)** / **Space Complexity (Best) O(1)**
 
 `Selection Sort` => **Time Complexity (Best) O(n^2)** / **Time Complexity (Average) O(n^2)** / **Time Complexity (Worst) O(n^2)** **Space Complexity (Best) O(1)**
+
+
+## Recap
+
+. Sorting is Fundamental!
+. Bubble sort, selection sort, and insertion sort are all roughly equivalent 
+. All have average time complexities that are quadratic
+. We can do better ...but we need more complex algorithms!

@@ -201,3 +201,11 @@ function insertionSort(arr) {
 in time complexity it's pretty similar to the other ones, but if our data is almost all sorted => it's good to use this sorting algorithm.
 
 and if your data, there's something called online algorithm => it receives new data => does not have to have the entire array at once => in this case insertion sort is good at as well. in this case insertion sort is great.
+
+## Big O of Sorting Algorithms
+
+`Bubble Sort` => **Time Complexity (Best) O(n)** **Time Complexity (Average) O(n^2)** **Time Complexity (Worst) O(n^2)** **Space Complexity (Best) O(1)**  
+
+`Insertion Sort` => **Time Complexity (Best) O(n)** **Time Complexity (Average) O(n^2)** **Time Complexity (Worst) O(n^2)** **Space Complexity (Best) O(1)**
+
+`Selection Sort` => **Time Complexity (Best) O(n^2)** **Time Complexity (Average) O(n^2)** **Time Complexity (Worst) O(n^2)** **Space Complexity (Best) O(1)**

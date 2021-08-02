@@ -166,3 +166,32 @@ bubble sort, we're basically swapping over and over to get the largest item to t
 **so, selection sort is better than bubble sort**
 
 **swapping is not good for memory, we're worried actually doing the swap, which is not very common to be honest, but if you were then selection sort is better, otherwise it's not very good. but it is easy and it helps us to prepare for some of the other algorithms**
+
+
+## Insertion Sort
+
+it's pretty similar to bubble and selection sort, however there are couple key distinctions, that insertion sort is actually good at.
+
+Builds up the sort by gradually creating a larger left half which is always sorted.
+
+### Insertoin Sort 
+
+. Start by picking the second element in the array
+. Now compare the second element with the one before it and swap if necessary
+. Continue to the next element ...
+
+### Insertion Sort Implementation
+
+```js
+function insertionSort(arr) {
+  for (var i = 1; i < arr.length; i++) {
+    var currentVal = arr[i];
+    for (var j = i - 1; j >= 0 && arr[j] > currentVal; j--) {
+       arr[j+1] = arr[j]
+    }
+    arr[j+1] = currentVal;
+  }
+  
+  return arr
+}
+```

@@ -195,3 +195,9 @@ function insertionSort(arr) {
   return arr
 }
 ```
+
+### Big O of insertion sort
+
+in time complexity it's pretty similar to the other ones, but if our data is almost all sorted => it's good to use this sorting algorithm.
+
+and if your data, there's something called online algorithm => it receives new data => does not have to have the entire array at once => in this case insertion sort is good at as well. in this case insertion sort is great.

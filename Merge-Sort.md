@@ -106,3 +106,13 @@ function mergeSort(arr) {
    return merge(left, right);
 }
 ```
+
+## Big O of mergeSort
+
+Time Complexity (Best) => `O(n log n)`
+
+Time Complexity (Average) => `O(n log n)`
+
+Time Complexity (Worst) => `O(n log n)`
+
+Space Complexity => `O(n)`

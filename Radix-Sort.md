@@ -102,4 +102,4 @@ function mostDigits(nums) {
   . create buckets for each digit (0 to 9)
   . place each number in the corresponding bucket based on its kth digit 
 5. Replace our exisiting array with values in our buckets, starting with 0 and going up to 9
-6. return list at the end! 
+6. return list at the end!

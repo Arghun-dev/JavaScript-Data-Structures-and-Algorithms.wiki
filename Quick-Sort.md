@@ -51,24 +51,25 @@ we select some element as the pivot for this example we select the first element
 ## Pivot Helper Implementation
 
 ```js
-function pivot(arr, start=0, end=arr.length) {
-   function swap(array, i, j) {
+function pivot(arr, start = 0, end = arr.length - 1) {
+    function swap(array, i, j) {
       var temp = array[i];
       array[i] = array[j];
       array[j] = temp;
-   }
+    }
 
-   var pivot = arr[start];
-   var swapIndex = start;
-   for (var i = start + 1; i < arr.length; i++) {
-      if (pivot > arr[i]) { 
-         swapIndex++;
-         swap(arr, swapIndex, i)
+    let pivotIndex = start;
+    let pivot = arr[pivotIndex];
+    for (var i = pivotIndex + 1; i < arr.length; i++) {
+      if (arr[i] < pivot) {
+        pivotIndex++;
+        swap(arr, pivotIndex, i);
       }
-   }
-   swap(arr, start, swapIndex);
-   return swapIndex;
-}
+    }
+
+    swap(arr, pivotIndex, start);
+    return pivotIndex;
+  }
 ```
 
 ## Quicksort Pseudocode

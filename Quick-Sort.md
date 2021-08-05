@@ -91,3 +91,13 @@ function quickSort(arr, left = 0, right = arr.length - 1) {
    return arr;
 }
 ```
+
+### Big O of Quicksort
+
+Time Complexity (Best) => `O(n log n)`
+
+Time Complexity (Average) => `O(n log n)`
+
+Time Complexity (Worst) => `O(n^2)`
+
+Space Complexity => `O(log n)`

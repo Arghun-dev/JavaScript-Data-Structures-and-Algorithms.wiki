@@ -135,3 +135,13 @@ function radixSort(nums) {
   return nums;
 }
 ```
+
+## Radix Sort Big O
+
+Time Complexity (Best) => `O(nk)`
+
+Time Complexity (Average) => `O(nk)`
+
+Time Complexity (Worst) => `O(nk)`
+
+Time Complexity (Best) => `O(n + k)`

@@ -13,3 +13,39 @@ We will implement each one of these as their own class, so we'll define it from 
 Different Data Structures excel at different things. Some of them are pretty specialized but some of them are pretty general commonly use things like an `array` or `object` in `javascript`, which is why those come for free. we don't have to implement those on our own, but if we're trying to work with a red and black tree or undirected graph or somethinf like that you usually don't get that for free in a programming language. they are useful in special cases and you have to know when to use them. you have to know about them, in order to write one. 
 
 all of these do the same thing at the end of the day. 
+
+## The Syntax
+
+```js
+class Student {
+  constructor(firstName, lastName) {
+    this.firstName = firstName;
+    this.lastName = lastName;
+  }
+}
+```
+
+The method to create new objects **must** be called constructor.
+
+The class keyword creates a constant, so you can not redefine it. Watch out for the syntax as well!
+
+## Creating Objects from Classes
+
+We use the `new` keyword.
+
+```js
+class Student {
+  constructor(firstName, lastName) {
+    this.firstName = firstName;
+    this.lastName = lastName;
+  }
+}
+
+this.firstStudent = new Student('Colt', 'Steele');
+this.secondStudent = new Student('Arghun', 'Mousanezhad');
+
+firstStudent = {
+   firstName: 'Colt',
+   lastName: 'Steele'
+}
+```

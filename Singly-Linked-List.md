@@ -44,4 +44,41 @@ singly linked list comes from the fact that each node is only connected one dire
 
 ## Started Code and push Intro
 
-Remember that a linked list is just a collection of nodes. so let's defining a class for each
+Remember that a linked list is just a collection of nodes. so let's defining a class for each node.
+
+```js
+// piece of data - val
+// reference to next node - next
+
+class Node {
+  constructor(val) {
+    this.val = val;
+    this.next = null;
+  }
+}
+
+class SinglyLinkedList {
+  constructor() {
+    this.head = null;
+    this.tail = null;
+    this.length = 0;
+  }
+
+  push(val) {
+    
+  }
+}
+
+const list = new SinglyLinkedList();
+list.push("Hello");
+list.push("GoodBye");
+``` 
+
+## Pushing 
+
+Adding a new **node** to the end of the Linked List!
+
+**Pushing pseudocode**
+
+. This function should accept a value
+. Create a new node using the value passed to the function

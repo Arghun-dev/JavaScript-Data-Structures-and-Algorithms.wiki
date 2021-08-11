@@ -40,3 +40,8 @@ singly linked list comes from the fact that each node is only connected one dire
 **because arrays are indexed, if we insert something at the beginning or in the middle we've already talked about this. everything has to be re-indexed. in a linked list that's not the case**
 
 **So main reason you wanna use linked list, if you really care about the insertion and deletion, specially if you work with really really long pieces of data set and you don't need random access you just need to store it in a list.**
+
+
+## Started Code and push Intro
+
+Remember that a linked list is just a collection of nodes. so let's defining a class for each

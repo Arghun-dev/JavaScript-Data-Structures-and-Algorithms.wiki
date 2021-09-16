@@ -18,7 +18,7 @@ so we don't keep track of every single item in the middle, we just keep track of
 
 singly linked list comes from the fact that each node is only connected one directionally to the next node.
 
-**Doubly Linked List** Also as a connection pointing back to the previous node and we'll talk about the pros and cons to that.
+**Doubly Linked List** Also has a connection pointing back to the previous node and we'll talk about the pros and cons to that.
 
 ## Comparisons with Arrays
 

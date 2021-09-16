@@ -11,7 +11,7 @@ it's a data structure that stores whatever data you want, strings, numbers, ... 
 
 . A data structure that contains a **head**, **tail** and **length** property.
 
-`head` => **is the beginning of the length list**
+`head` => **is the beginning of the linked list**
 `tail` => **is the end**
 
 so we don't keep track of every single item in the middle, we just keep track of the head and from the head we can figure out the next one. And also we keep track the length to make things easier.
